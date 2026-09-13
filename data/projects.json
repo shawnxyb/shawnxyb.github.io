@@ -1,0 +1,10 @@
+[
+  {"name":"link-prediction-projects","title":"从连接中，理解网络。","category":"research","label":"图学习 · 课程研究","description":"公平性链路预测与 Facebook LightGCN 实验。将模型代码、对比结果、实验报告和课堂展示整理成完整的研究记录。","tags":["LightGCN","Graph Learning","公平性评测"],"visual":"graph"},
+  {"name":"BigInt-Calculator","title":"让计算，突破整数边界。","category":"engineering","label":"算法 · 工程实践","description":"C++ 任意长度整数四则运算器。探索分块存储、FFT 乘法优化，以及双栈法和调度场算法的表达式求值。","tags":["C++","FFT","数据结构"],"visual":"math"},
+  {"name":"stock-timing-matlab-experiment","title":"用实验，检验一个想法。","category":"research","label":"数学建模 · 课程实验","description":"使用 MATLAB 研究股票特征与买入时机，保留策略汇总、运行日志、图表和 LaTeX 报告，便于复核实验过程。","tags":["MATLAB","数学建模","LaTeX"],"visual":"chart"},
+  {"name":"Tetris","title":"俄罗斯方块","category":"games","label":"交互 · 游戏实践","description":"基于 acllib 图形库的 C++ 俄罗斯方块，用面向对象设计组织经典玩法。","tags":["C++","OOP","acllib"],"visual":"blocks"},
+  {"name":"Cat-Mouse-Game","title":"猫鼠追逐游戏","category":"games","label":"交互 · 游戏实践","description":"C++ 猫鼠追逐游戏，探索自动追逐、键盘控制与逃跑行为，结合音效和位图资源。","tags":["C++","AI","Graphics"],"visual":"game"},
+  {"name":"Minesweeper","title":"扫雷","category":"games","label":"交互 · 游戏实践","description":"C 语言扫雷游戏优化版，在经典玩法中练习图形界面与交互设计。","tags":["C","Game","Graphics"],"visual":"grid"},
+  {"name":"Snake","title":"贪吃蛇","category":"games","label":"交互 · 游戏实践","description":"C 语言贪吃蛇游戏优化版，从基础逻辑到操作体验，逐步完善一个可玩的作品。","tags":["C","Game","Graphics"],"visual":"snake"},
+  {"name":"shawnxyb.github.io","title":"我的数字工作台","category":"engineering","label":"网页 · 本站","description":"一个轻量的个人作品集，记录代码、实验和学习过程。支持主题切换与项目检索。","tags":["HTML / CSS","JavaScript","GitHub Pages"],"visual":"web"}
+]
